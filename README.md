@@ -6,6 +6,14 @@ The Ghost-Watch C2 Terminal (Apex Tier) with its Advanced Canary Trap System, a 
 
 - React, Vite, Tailwind CSS, Lucide icons, Motion
 
+## Clone the repository
+
+```bash
+git clone https://github.com/piyyy314/Ghost-Watch-Terminal-2.git
+cd Ghost-Watch-Terminal-2
+npm install
+```
+
 ## Getting started
 
 ```bash
