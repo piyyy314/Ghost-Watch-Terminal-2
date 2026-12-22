@@ -1,10 +1,28 @@
-# Ghost-Watch Terminal
+<div align="center">
 
-The Ghost-Watch C2 Terminal (Apex Tier) with its Advanced Canary Trap System, a terminal-style operational interface built as a React and Vite app.
+# ⌗ GHOST-WATCH // TERMINAL 02
+
+**OPERATOR INTERFACE · CANARY-TRAP CONCEPTS · SECURITY LAB VISUALIZATION**
+
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS 4](https://img.shields.io/badge/Tailwind-4-38bdf8.svg?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
+
+*A React/Vite terminal-style interface prototype for exploring Ghost-Watch operator workflows and canary-trap concepts.*
+
+**Repository controls:** no lockfile, CI workflow, or root license file is currently present. Technology badges are not build evidence or a license grant. Treat all telemetry and operational displays as simulations unless connected to a verified backend.
+
+</div>
+
+---
 
 ## Stack
 
-- React, Vite, Tailwind CSS, Lucide icons, Motion
+- React 19
+- Vite 6
+- Tailwind CSS 4
+- Lucide icons and Motion
 
 ## Clone the repository
 
@@ -17,15 +35,15 @@ npm install
 ## Getting started
 
 ```bash
-npm install
-npm run dev              # http://localhost:3000
+npm run dev
 ```
 
-| Script | What it does |
-| --- | --- |
-| `npm run dev` | Vite dev server on port 3000 |
-| `npm run build` | Production build to `dist/` |
-| `npm run preview` | Preview the production build |
-| `npm run lint` | Type-check with `tsc --noEmit` |
+## Validate and build
 
-Never commit a real `.env` file.
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+Never commit a real `.env` file or provider credentials.
