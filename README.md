@@ -1,5 +1,3 @@
-<div align="center">
-
 # ⌗ GHOST-WATCH // TERMINAL 02
 
 **OPERATOR INTERFACE · CANARY-TRAP CONCEPTS · SECURITY LAB VISUALIZATION**
@@ -13,7 +11,6 @@
 
 **Repository controls:** no lockfile, CI workflow, or root license file is currently present. Technology badges are not build evidence or a license grant. Treat all telemetry and operational displays as simulations unless connected to a verified backend.
 
-</div>
 
 ---
 
